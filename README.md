@@ -300,6 +300,18 @@ Request flow: `public/index.php` → `src/bootstrap.php` builds a PSR-7 request 
 
 ---
 
+## Contributing
+
+Contributions are welcome. See [CONTRIBUTING.md](CONTRIBUTING.md) for the development setup, coding standards, testing requirements and pull request process.
+
+---
+
+## Security
+
+Please report vulnerabilities privately; see [SECURITY.md](SECURITY.md). Don't open public issues for security problems.
+
+---
+
 ## Code of Conduct
 
 This project follows the [Contributor Covenant Code of Conduct](CODE_OF_CONDUCT.md). By participating, you agree to uphold it.
