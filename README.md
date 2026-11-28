@@ -300,6 +300,12 @@ Request flow: `public/index.php` → `src/bootstrap.php` builds a PSR-7 request 
 
 ---
 
+## Code of Conduct
+
+This project follows the [Contributor Covenant Code of Conduct](CODE_OF_CONDUCT.md). By participating, you agree to uphold it.
+
+---
+
 ## License
 
 Released under the [MIT License](LICENSE).
